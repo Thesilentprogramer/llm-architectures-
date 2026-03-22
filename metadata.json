@@ -1,0 +1,5 @@
+{
+  "name": "LLM Attention Variants",
+  "description": "An interactive neo-brutalist guide to different types of LLM attention architectures based on Sebastian Raschka's article.",
+  "requestFramePermissions": []
+}
